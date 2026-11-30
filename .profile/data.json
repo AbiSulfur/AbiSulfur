@@ -1,5 +1,5 @@
 {
- "key": "dfa416c9",
+ "key": "2264355f",
  "stars": 2,
  "contributions": 148,
  "repos": 24,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
